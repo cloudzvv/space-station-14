@@ -3,3 +3,25 @@
   components:
   - type: Contraband
     tier: Tier4
+
+- type: !PartialOnly entity
+  id: ClothingOuterArmorMetalHydrogen
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.65
+        Piercing: 0.55
+        Heat: 0.7
+
+
+- type: !PartialOnly entity
+  id: ClothingHeadHelmetMetalHydrogen
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.90
+        Slash: 0.92
+        Piercing: 0.91
